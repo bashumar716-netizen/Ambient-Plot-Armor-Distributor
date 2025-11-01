@@ -5,10 +5,15 @@ authors = []
 telemetry = true
 cache_dir = '.\.cache'
 requirements = []
+[contracts.deus-ex-middleware]
+path = 'contracts/deus-ex-middleware.clar'
+clarity_version = 3
+epoch = 'latest'
+
 [contracts.foreshadowing-inserter]
 path = 'contracts/foreshadowing-inserter.clar'
 clarity_version = 3
-epoch = 'latest'
+epoch = '3.2'
 [repl.analysis]
 passes = ['check_checker']
 
